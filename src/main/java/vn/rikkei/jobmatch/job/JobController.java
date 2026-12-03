@@ -30,4 +30,9 @@ public class JobController {
     public JobResponse getById(@PathVariable Long id) {
         return jobService.getById(id);
     }
+
+    @GetMapping("/stats")
+    public JobStatsResponse getStats() {
+        return jobService.getStats();
+    }
 }
